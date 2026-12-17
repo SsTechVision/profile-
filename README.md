@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=300&color=0:0B1220,45:2563EB,100:7C3AED&text=SS%20TechVision&fontColor=FFFFFF&fontSize=65&fontAlignY=42&animation=fadeIn&desc=TURNING%20VISION%20INTO%20TECHNOLOGY&descAlignY=65&descSize=19" width="100%" alt="SS TechVision Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2500&color=0:0B1220,45:2563EB,100:7C3AED&text=SS%20TechVision&fontColor=FFFFFF&fontSize=65&fontAlignY=42&animation=fadeIn&desc=TURNING%20VISION%20INTO%20TECHNOLOGY&descAlignY=65&descSize=19" width="100%" alt="SS TechVision Banner"/>
 
 <br/>
 
