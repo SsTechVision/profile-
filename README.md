@@ -1,4 +1,4 @@
-<!-- ================= HERO SECTION ================= -->
+ <!-- ================= HERO SECTION ================= -->
 
 <div align="center">
 
@@ -6,24 +6,29 @@
 
 <br/>
 
-### 🚀 Digital Innovation | Software Development | Creative Technology
+<h3>🚀 Digital Innovation | Software Development | Creative Technology</h3>
 
-**Building powerful digital experiences for tomorrow's businesses.**
+<p>Building powerful digital experiences for tomorrow's businesses.</p>
 
 <br/>
 
 <a href="https://wa.me/917522957617">
-<img src="https://img.shields.io/badge/💬_Let's_Work_Together-2563EB?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/✦_Let's_Connect-2563EB?style=for-the-badge&labelColor=0B1220" alt="Let's Connect"/>
 </a>
+&nbsp;
 <a href="#our-services">
-<img src="https://img.shields.io/badge/Explore_Services-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Explore_Services-7C3AED?style=for-the-badge&labelColor=0B1220" alt="Explore Services"/>
+</a>
+&nbsp;
+<a href="#featured-projects">
+  <img src="https://img.shields.io/badge/View_Projects-06B6D4?style=for-the-badge&labelColor=0B1220" alt="View Projects"/>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/WEBSITE%20DEVELOPMENT-0B1220?style=for-the-badge&logo=googlechrome&logoColor=60A5FA"/>
-<img src="https://img.shields.io/badge/WEB%20APPLICATIONS-0B1220?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/MOBILE%20APPLICATIONS-0B1220?style=for-the-badge&logo=android&logoColor=3DDC84"/>
+<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-0B1220?style=flat-square&logo=googlechrome&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/WEB_APPLICATIONS-0B1220?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/MOBILE_APPS-0B1220?style=flat-square&logo=android&logoColor=3DDC84"/>
 
 </div>
 
@@ -47,14 +52,14 @@ We help startups, entrepreneurs and businesses establish their digital presence 
 <tr>
 <td width="50%" align="center">
 
-### 🎯 Our Mission
+<h3>🎯 Our Mission</h3>
 
 To deliver affordable, innovative and reliable digital solutions that help businesses grow.
 
 </td>
 <td width="50%" align="center">
 
-### 🔭 Our Vision
+<h3>🔭 Our Vision</h3>
 
 To become a trusted technology partner for businesses through creativity and continuous innovation.
 
@@ -72,14 +77,14 @@ To become a trusted technology partner for businesses through creativity and con
 <tr>
 <td width="50%" align="center">
 
-### 🌐 Website Development
+<h3>🌐 Website Development</h3>
 
 Modern, responsive and professional business websites.
 
 </td>
 <td width="50%" align="center">
 
-### 💻 Web Applications
+<h3>💻 Web Applications</h3>
 
 Dynamic, scalable and user-friendly web applications.
 
@@ -88,14 +93,14 @@ Dynamic, scalable and user-friendly web applications.
 <tr>
 <td width="50%" align="center">
 
-### 📱 Mobile Applications
+<h3>📱 Mobile Applications</h3>
 
 Smart and intuitive mobile application solutions.
 
 </td>
 <td width="50%" align="center">
 
-### 🛒 E-Commerce Solutions
+<h3>🛒 E-Commerce Solutions</h3>
 
 Feature-rich online stores and shopping platforms.
 
@@ -104,14 +109,14 @@ Feature-rich online stores and shopping platforms.
 <tr>
 <td width="50%" align="center">
 
-### ⚙️ Custom Software
+<h3>⚙️ Custom Software</h3>
 
 Tailored software solutions for business requirements.
 
 </td>
 <td width="50%" align="center">
 
-### 🔌 API & Database Integration
+<h3>🔌 API & Database Integration</h3>
 
 Secure integrations and efficient database solutions.
 
@@ -120,14 +125,14 @@ Secure integrations and efficient database solutions.
 <tr>
 <td width="50%" align="center">
 
-### 🎨 UI/UX Design
+<h3>🎨 UI/UX Design</h3>
 
 Clean, attractive and user-focused interfaces.
 
 </td>
 <td width="50%" align="center">
 
-### 🔧 Maintenance & Support
+<h3>🔧 Maintenance & Support</h3>
 
 Ongoing updates, improvements and technical support.
 
@@ -144,73 +149,73 @@ Ongoing updates, improvements and technical support.
 <h3 align="center">🎨 Frontend Development</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark" alt="Frontend Technologies"/>
 </p>
 
 <h3 align="center">⚙️ Backend Development</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,spring&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,spring&theme=dark" alt="Backend Technologies"/>
 </p>
 
 <h3 align="center">🗄️ Database & Tools</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode,figma,postman&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode,figma,postman&theme=dark" alt="Database and Development Tools"/>
 </p>
 
 ---
 
 <!-- ================= PROJECTS ================= -->
 
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
+<h2 id="featured-projects" align="center">🚀 FEATURED PROJECTS</h2>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🌐 SS TechVision Website
+<h3>🌐 SS TechVision Website</h3>
 
 Official company website showcasing our services, portfolio and business identity.
 
-**Stack:** React • Vite • CSS
+**Tech Stack:** React • Vite • CSS
 
-**Status:** In Development
+**Status:** 🟡 In Development
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📊 Business Management System
+<h3>📊 Business Management System</h3>
 
-A planned platform for inventory, sales, customers and business reporting.
+A business platform for inventory, sales, customer management and reporting.
 
-**Stack:** React • Node.js • MySQL
+**Tech Stack:** React • Node.js • MySQL
 
-**Status:** Planned
+**Status:** ⚪ Planned
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📱 Service Booking Application
+<h3>📱 Service Booking Application</h3>
 
-A planned mobile application for service discovery and appointment booking.
+A mobile application concept for service discovery and appointment booking.
 
-**Stack:** React Native • Node.js • MySQL
+**Tech Stack:** React Native • Node.js • MySQL
 
-**Status:** Planned
+**Status:** ⚪ Planned
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💡 Custom Digital Solutions
+<h3>💡 Custom Digital Solutions</h3>
 
-We develop tailored solutions based on real business requirements.
+Tailored digital products developed around real business requirements.
 
-**Stack:** Based on project needs
+**Tech Stack:** Based on project requirements
 
-**Status:** Ongoing Development
+**Status:** 🔵 Ongoing Development
 
 </td>
 </tr>
@@ -222,21 +227,54 @@ We develop tailored solutions based on real business requirements.
 
 <h2 align="center">🌟 WHY CHOOSE SS TECHVISION?</h2>
 
-<div align="center">
+<table>
+<tr>
+<td align="center" width="33%">
 
-| 💎 Quality | ⚡ Innovation |
-|:---:|:---:|
-| Quality-focused development | Modern technologies |
+### 💎 Quality
 
-| 📱 Responsive | 🤝 Collaboration |
-|:---:|:---:|
-| Mobile-first experiences | Transparent communication |
+Quality-focused development
 
-| 💰 Affordable | 🔒 Reliable |
-|:---:|:---:|
-| Budget-conscious solutions | Secure development practices |
+</td>
+<td align="center" width="33%">
 
-</div>
+### ⚡ Innovation
+
+Modern technologies
+
+</td>
+<td align="center" width="33%">
+
+### 📱 Responsive
+
+Mobile-first experiences
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### 🤝 Collaboration
+
+Transparent communication
+
+</td>
+<td align="center">
+
+### 💰 Affordable
+
+Budget-conscious solutions
+
+</td>
+<td align="center">
+
+### 🔒 Reliable
+
+Security-conscious development
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -248,12 +286,12 @@ We develop tailored solutions based on real business requirements.
 
 Have an idea, a project or a business challenge?
 
-**Let's turn your vision into technology.**
+<h3>Let's turn your vision into technology.</h3>
 
 <br/>
 
 <a href="https://wa.me/917522957617">
-<img src="https://img.shields.io/badge/WhatsApp-Contact_Us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/WhatsApp-Chat_With_Us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
 </a>
 
 <br/><br/>
@@ -262,19 +300,22 @@ Have an idea, a project or a business challenge?
 
 <br/>
 
-**SS TechVision**  
+**SS TechVision**
+
 *Turning Vision Into Technology.*
 
 </div>
 
 ---
 
+<!-- ================= FOOTER ================= -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=120&section=footer" width="100%"/>
 
-**© SS TechVision | Digital & Technology Solutions**
+<h3>Innovate. Develop. Transform.</h3>
 
-⭐ Innovate. Develop. Transform.
+<sub>© SS TechVision | Digital & Technology Solutions</sub>
 
 </div>
