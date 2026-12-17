@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=380&color=0:050816,25:0B2D5C,50:2563EB,75:6D28D9,100:050816&text=SS%20TechVision&fontColor=FFFFFF&fontSize=65&fontAlignY=45&animation=fadeIn&desc=TURNING%20VISION%20INTO%20TECHNOLOGY&descAlignY=68&descSize=19" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:050816,25:0B2D5C,50:2563EB,75:6D28D9,100:050816&text=SS%20TechVision&fontColor=FFFFFF&fontSize=65&fontAlignY=45&animation=fadeIn&desc=TURNING%20VISION%20INTO%20TECHNOLOGY&descAlignY=68&descSize=19" width="100%" />
 
 <br/>
 
